@@ -1,5 +1,6 @@
 import React from 'react';
-import cctvHero from '../../../assets/images/cctv-hero.jpg';
+
+const cctvHero = '/Modern CCTV Camera Overlooking Office Building.png';
 
 export const LoginHeroBackground: React.FC = () => {
   return (
