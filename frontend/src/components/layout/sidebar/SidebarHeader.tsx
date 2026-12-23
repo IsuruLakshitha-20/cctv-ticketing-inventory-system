@@ -1,5 +1,6 @@
 import React from 'react';
-import slSolutionsLogo from '../../../assets/images/sl-solutions-logo.png';
+
+const slSolutionsLogo = '/Glossy Blue CCTV Solutions Logo.png';
 
 export const SidebarHeader: React.FC = () => {
   return (

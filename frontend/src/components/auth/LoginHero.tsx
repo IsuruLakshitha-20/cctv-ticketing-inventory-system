@@ -1,9 +1,9 @@
 import React from 'react';
-import slSolutionsLogo1 from '../../assets/images/sl-solutions-logo1.png';
 import { LoginHeroBackground } from './hero/LoginHeroBackground';
 import { LoginHeroFeatureCards } from './hero/LoginHeroFeatureCards';
 
 const CURRENT_YEAR = new Date().getFullYear();
+const slSolutionsLogo1 = '/Glossy Blue CCTV Solutions Logo.png';
 
 export const LoginHero: React.FC = () => {
   return (
